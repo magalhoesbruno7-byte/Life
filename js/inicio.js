@@ -45,8 +45,18 @@ function pesquisar() {
     }
 
     // Mostra o atalho quando combina com a pesquisa
-    acessoRapido.hidden = !normalizar('oswestry odi lombar coluna demonstração demo').includes(texto);
+    let termosAtalho = normalizar('oswestry odi lombar coluna demonstração demo');
+
+    if (termosAtalho.includes(texto)) {
+        acessoRapido.hidden = false;
+    } else {
+        acessoRapido.hidden = true;
+    }
 
     // Aviso sem resultados
-    aviso.hidden = encontrados > 0;
+    if (encontrados > 0) {
+        aviso.hidden = true;
+    } else {
+        aviso.hidden = false;
+    }
 }

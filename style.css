@@ -504,7 +504,8 @@ body {
 
 .pagina-inicio .cabecalho-inicio {
     background: #39675D;
-    padding: 16px;
+    padding: 16px 16px 40px;
+    border-radius: 0 0 50% 50% / 0 0 16px 16px;
 }
 
 .pagina-inicio .topo-inicio {
@@ -545,8 +546,10 @@ body {
     align-items: center;
     gap: 8px;
     min-height: 48px;
+    position: relative;
     padding: 0 16px;
-    margin: 16px 0 0;
+    margin: -24px 0 16px;
+    border: 1px solid #D6D7CB;
     border-radius: 8px;
     background: #FFFDFB;
 }
@@ -581,8 +584,8 @@ body {
 /* O foco aparece no campo inteiro */
 
 .pagina-inicio .campo-busca:focus-within {
-    outline: 2px solid white;
-    outline-offset: 3px;
+    outline: 2px solid #315E53;
+    outline-offset: 2px;
 }
 
 .pagina-inicio .campo-busca input:focus {
@@ -593,16 +596,15 @@ body {
 /* Conteúdo e acesso rápido */
 
 .pagina-inicio .conteudo-inicio {
-    flex: 1;
-    padding: 16px;
+    padding: 0 16px 24px;
 }
 
 .pagina-inicio section {
     margin: 0;
 }
 
-.pagina-inicio .acesso-rapido:not([hidden]) + .regioes-inicio {
-    margin-top: 24px;
+.pagina-inicio .acesso-rapido {
+    margin-bottom: 24px;
 }
 
 .pagina-inicio .acesso-rapido h2 {
@@ -678,7 +680,7 @@ body {
     justify-items: center;
     align-items: center;
     gap: 8px;
-    padding: 16px;
+    padding: 16px 8px;
     border: 1px solid #D6D7CB;
     border-radius: 16px;
     text-align: center;
@@ -693,7 +695,7 @@ body {
 .pagina-inicio .nome-regiao {
     align-self: center;
     width: 100%;
-    font-size: 24px;
+    font-size: 20px;
     font-weight: 700;
     line-height: 1.2;
 }
@@ -745,7 +747,7 @@ body {
 /* Identificação institucional */
 
 .pagina-inicio .rodape-inicio {
-    padding: 8px 16px 24px;
+    padding: 0 16px 24px;
 }
 
 .pagina-inicio .rodape-inicio p {
@@ -760,10 +762,12 @@ body {
 /* Ajustes para telas menores e maiores */
 
 @media (max-width: 360px) {
-    .pagina-inicio .cartao-regiao {
-        padding: 8px;
+    .pagina-inicio .nome-regiao {
+        font-size: 18px;
     }
+}
 
+@media (min-width: 420px) {
     .pagina-inicio .nome-regiao {
         font-size: 22px;
     }
@@ -776,6 +780,10 @@ body {
 
     .pagina-inicio .grade-regioes {
         grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .pagina-inicio .nome-regiao {
+        font-size: 24px;
     }
 }
 
