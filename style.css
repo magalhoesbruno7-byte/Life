@@ -538,7 +538,7 @@ body {
     margin: 0;
     color: #E0EDE8;
     font-size: 14px;
-    font-weight: 400;
+    font-weight: 600;
 }
 
 .pagina-inicio .campo-busca {
@@ -548,7 +548,7 @@ body {
     min-height: 48px;
     position: relative;
     padding: 0 16px;
-    margin: 40px 0 0;
+    margin: 24px 0 0;
     border: 1px solid #D6D7CB;
     border-radius: 8px;
     background: #FFFDFB;
@@ -596,7 +596,7 @@ body {
 /* Conteúdo e acesso rápido */
 
 .pagina-inicio .conteudo-inicio {
-    padding: 0 16px 24px;
+    padding: 16px 16px 24px;
 }
 
 .pagina-inicio section {
