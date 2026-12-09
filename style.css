@@ -504,7 +504,7 @@ body {
 
 .pagina-inicio .cabecalho-inicio {
     background: #39675D;
-    padding: 24px 16px 16px;
+    padding: 24px 16px 24px;
     border-radius: 0 0 50% 50% / 0 0 16px 16px;
 }
 
@@ -548,7 +548,7 @@ body {
     min-height: 48px;
     position: relative;
     padding: 0 16px;
-    margin: 24px 0 0;
+    margin: 16px 0 0;
     border: 1px solid #D6D7CB;
     border-radius: 8px;
     background: #FFFDFB;
