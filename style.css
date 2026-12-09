@@ -388,8 +388,50 @@ body {
 
 /* Lista de questionários */
 
+.pagina-categorias {
+    background: #F6F3EE;
+}
+
+.conteudo-categorias {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.cabecalho-categorias {
+    background: #39675D;
+    color: white;
+    padding: 16px 20px;
+}
+
+.topo-categorias {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 32px;
+}
+
+.voltar-categorias {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.voltar-categorias svg {
+    width: 20px;
+    height: 20px;
+}
+
+.pagina-categorias .area-principal {
+    flex: none;
+    padding: 24px 20px;
+}
+
 .titulo-regiao {
-    margin-bottom: 16px;
+    margin-bottom: 24px;
 }
 
 .titulo-regiao p {
@@ -401,53 +443,93 @@ body {
 .titulo-regiao h1 {
     margin: 0;
     color: #203B34;
-    font-size: 28px;
+    font-size: 36px;
     font-weight: 700;
     line-height: 1.2;
+}
+
+.titulo-lista {
+    margin: 0 0 4px;
+    color: #203B34;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.pagina-categorias .orientacao {
+    margin: 0 0 16px;
+    font-size: 14px;
+}
+
+.pagina-categorias .lista-opcoes {
+    gap: 12px;
 }
 
 .cartao-questionario {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
-    background: #FFF;
-    border: 1px solid #E4E0D7;
-    border-radius: 13px;
-    padding: 13px 12px;
+    gap: 12px;
+    background: #FFFDFB;
+    border: 1px solid #D6D7CB;
+    border-radius: 16px;
+    padding: 16px;
     color: #203B34;
     text-decoration: none;
-    font-size: 14px;
     min-height: 72px;
 }
 
+.nome-instrumento {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
 .cartao-questionario strong {
-    display: block;
-    font-size: 15px;
-    margin-bottom: 3px;
+    font-size: 16px;
+}
+
+.nome-instrumento span {
+    color: #65756E;
+    font-size: 12px;
 }
 
 .cartao-questionario small {
     display: block;
-    font-size: 12px;
+    font-size: 13px;
     line-height: 1.3;
     color: #52685F;
 }
 
-.cartao-questionario span {
-    background: #F3E6BB;
-    color: #594A20;
-    font-size: 11px;
-    font-weight: bold;
-    white-space: nowrap;
-    border-radius: 16px;
-    padding: 4px 8px;
+.cartao-questionario svg {
+    width: 20px;
+    height: 20px;
+    color: #315E53;
+    flex-shrink: 0;
 }
 
 .cartao-questionario .estado-instrumento {
-    font-size: 10px;
+    font-size: 12px;
     margin-top: 4px;
     color: #65756E;
+}
+
+a.cartao-questionario:hover {
+    border-color: #39675D;
+}
+
+.rodape-categorias {
+    padding: 0 20px 24px;
+}
+
+.rodape-categorias p {
+    margin: 0;
+    padding-top: 16px;
+    border-top: 1px solid #D6D7CB;
+    color: #52685F;
+    font-size: 12px;
+    line-height: 1.5;
 }
 
 .em-construcao {
