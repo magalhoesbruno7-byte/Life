@@ -11,6 +11,7 @@ const termos = {
 // Deixa o texto sem acentos e em minúsculo
 function normalizar(texto) {
     texto = texto.toLowerCase();
+    // Separa os acentos das letras para poder remover
     texto = texto.normalize('NFD');
     texto = texto.replace(/[\u0300-\u036f]/g, '');
     return texto;
