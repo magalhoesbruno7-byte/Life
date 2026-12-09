@@ -54,8 +54,6 @@
                 <!-- Perguntas -->
                 <template x-for="(pergunta, indice) in perguntas" :key="indice">
                     <section x-show="etapa === indice + 1">
-                        <p class="texto-ilustrativo">Uso demonstrativo. Não utilizar em avaliações clínicas.</p>
-
                         <fieldset class="grupo-pergunta">
                             <legend class="titulo-pergunta" x-text="pergunta.texto"></legend>
 
