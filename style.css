@@ -488,89 +488,72 @@ body {
 }
 
 
-.pagina-inicio .cabecalho-inicio {
-    background: #39675D;
-    padding: 24px 20px 38px;
-    border-radius: 0 0 50% 50% / 0 0 9% 9%;
-    min-height: 184px;
+/* Página inicial */
+
+.pagina-inicio {
+    background: #F6F3EE;
 }
-.inicio-conteudo {
+
+.pagina-inicio .inicio-conteudo {
+    width: 100%;
     max-width: 420px;
     margin: 0 auto;
 }
 
-.marca {
+/* Cabeçalho e pesquisa */
+
+.pagina-inicio .cabecalho-inicio {
+    background: #39675D;
+    padding: 16px;
+}
+
+.pagina-inicio .topo-inicio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.pagina-inicio .marca {
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin-bottom: 22px;
+    gap: 8px;
 }
 
-.logo-life {
+.pagina-inicio .logo-life {
     display: block;
-    width: 36px;
-    height: 49px;
+    width: 24px;
+    height: 32px;
     object-fit: contain;
-    flex-shrink: 0;
-    background: transparent;
 }
 
-.marca-texto {
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-    min-width: 0;
-}
-
-.marca strong {
-    font-size: 21px;
-    line-height: 1.1;
+.pagina-inicio .marca strong {
     color: white;
+    font-size: 20px;
+    line-height: 1.2;
 }
 
-.marca small {
-    color: #E9D18C;
-    font-size: 12px;
-    line-height: 1.35;
-}
-
-.cabecalho-inicio h1 {
-    color: white;
-    font-size: 26px;
-    margin: 0 0 5px;
-    line-height: 1.15;
-}
-
-.cabecalho-inicio p {
+.pagina-inicio .cabecalho-inicio h1 {
+    margin: 0;
     color: #E0EDE8;
     font-size: 14px;
-    margin: 0;
-    line-height: 1.4;
+    font-weight: 400;
 }
 
-.pagina-inicio .area-principal {
-    padding: 8px 20px 20px;
-}
-
-
-/* Lupa da pesquisa */
-
-.campo-busca {
+.pagina-inicio .campo-busca {
     display: flex;
     align-items: center;
-    gap: 10px;
-    border: 1px solid #DDDCD3;
-    border-radius: 13px;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 16px;
+    margin: 16px 0 0;
+    border-radius: 8px;
     background: #FFFDFB;
-    padding: 0 14px;
-    margin: 0 0 18px;
-    min-height: 46px;
-    box-shadow: 0 2px 7px #203B3410;
 }
 
-.campo-busca svg {
-    width: 19px;
-    height: 19px;
+.pagina-inicio .campo-busca svg {
+    width: 20px;
+    height: 20px;
     flex-shrink: 0;
     color: #315E53;
 }
@@ -578,133 +561,222 @@ body {
 .pagina-inicio .campo-busca input[type="search"] {
     width: 100%;
     min-width: 0;
-    border: 0;
+    height: 48px;
+    padding: 0;
     margin: 0;
-    padding: 8px 0;
-    height: 44px;
+    border: 0;
+    border-radius: 0;
     background: transparent;
     background-image: none;
     box-shadow: none;
-    font-size: 13px;
     color: #203B34;
-    border-radius: 0;
+    font: 16px Arial, sans-serif;
 }
 
-.campo-busca:focus-within {
-    outline: 2px solid #39675D;
-    outline-offset: 2px;
+.pagina-inicio .campo-busca input::placeholder {
+    color: #52685F;
+    opacity: 1;
 }
 
-.pagina-inicio .campo-busca input[type="search"]:focus {
+/* O foco aparece no campo inteiro */
+
+.pagina-inicio .campo-busca:focus-within {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+.pagina-inicio .campo-busca input:focus {
     outline: none;
     box-shadow: none;
 }
 
+/* Conteúdo e acesso rápido */
+
+.pagina-inicio .conteudo-inicio {
+    flex: 1;
+    padding: 16px;
+}
+
+.pagina-inicio section {
+    margin: 0;
+}
+
+.pagina-inicio .acesso-rapido:not([hidden]) + .regioes-inicio {
+    margin-top: 24px;
+}
+
+.pagina-inicio .acesso-rapido h2 {
+    margin: 0 0 8px;
+    color: #52685F;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.pagina-inicio .lista-atalhos {
+    display: grid;
+    gap: 8px;
+}
+
+.pagina-inicio .atalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 64px;
+    padding: 16px;
+    background: #E3ECE8;
+    border-radius: 8px;
+    color: #203B34;
+    text-decoration: none;
+}
+
+.pagina-inicio .atalho strong {
+    display: block;
+    font-size: 16px;
+    line-height: 1.25;
+}
+
+.pagina-inicio .atalho small {
+    display: block;
+    margin-top: 4px;
+    color: #52685F;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.pagina-inicio .atalho svg {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    color: #315E53;
+}
+
+.pagina-inicio .atalho:hover {
+    background: #D5E4DD;
+}
 
 /* Cartões das regiões */
 
-.grade-regioes {
+.pagina-inicio .regioes-inicio h2 {
+    margin: 0 0 16px;
+    color: #203B34;
+    font-size: 20px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.pagina-inicio .grade-regioes {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
 }
 
-.cartao-regiao {
+.pagina-inicio .cartao-regiao {
     display: grid;
     grid-template-rows: 1fr auto auto;
     justify-items: center;
     align-items: center;
     gap: 8px;
     padding: 16px;
+    border: 1px solid #D6D7CB;
+    border-radius: 16px;
     text-align: center;
     text-decoration: none;
-    border-radius: 16px;
+    background: #F1EFE9;
+    color: #52685F;
     min-width: 0;
-    background: #FFFDFB;
-    border: 1px solid #DDDCD3;
-    color: #203B34;
 }
 
-/* O título ocupa o espaço necessário para uma ou mais linhas */
+/* O título pode ocupar mais de uma linha */
 
-.nome-regiao {
-    align-self: end;
+.pagina-inicio .nome-regiao {
+    align-self: center;
     width: 100%;
-    font-size: 26px;
+    font-size: 24px;
     font-weight: 700;
     line-height: 1.2;
 }
 
-.cartao-regiao img {
+.pagina-inicio .cartao-regiao img {
     display: block;
     width: 56px;
     height: 56px;
     object-fit: contain;
+    opacity: .88;
 }
 
-.selo-regiao {
-    color: #65756E;
+.pagina-inicio .selo-regiao {
     font-size: 12px;
-    line-height: 1.5;
     font-weight: 400;
+    line-height: 1.5;
 }
 
-.cartao-regiao:focus-visible {
-    outline: 2px solid #315E53;
-    outline-offset: 3px;
-}
-
-.cartao-regiao:hover {
-    background: #F1F5F1;
+.pagina-inicio .cartao-regiao.disponivel {
+    background: #FFFDFB;
+    border-color: #C49A3D;
     color: #203B34;
+}
+
+.pagina-inicio .cartao-regiao.disponivel img {
+    opacity: 1;
+}
+
+.pagina-inicio .cartao-regiao.disponivel .selo-regiao {
+    color: #315E53;
+}
+
+.pagina-inicio .cartao-regiao:hover {
     border-color: #527B70;
 }
 
-.cartao-regiao.disponivel {
-    border-color: #D2A532;
+.pagina-inicio .cartao-regiao:focus-visible,
+.pagina-inicio .atalho:focus-visible {
+    outline: 2px solid #315E53;
+    outline-offset: 2px;
 }
 
-@media (max-width: 360px) {
-    .pagina-inicio .area-principal {
-        padding-left: 16px;
-        padding-right: 16px;
-    }
+.pagina-inicio .aviso {
+    margin: 16px 0 0;
+    color: #52685F;
+    font-size: 14px;
+}
 
-    .cartao-regiao {
+/* Identificação institucional */
+
+.pagina-inicio .rodape-inicio {
+    padding: 8px 16px 24px;
+}
+
+.pagina-inicio .rodape-inicio p {
+    margin: 0;
+    padding-top: 16px;
+    border-top: 1px solid #D6D7CB;
+    color: #52685F;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Ajustes para telas menores e maiores */
+
+@media (max-width: 360px) {
+    .pagina-inicio .cartao-regiao {
         padding: 8px;
     }
 
-    .nome-regiao {
-        font-size: 24px;
+    .pagina-inicio .nome-regiao {
+        font-size: 22px;
     }
 }
 
-.acesso-rapido {
-    margin-top: 17px;
-}
+@media (min-width: 768px) {
+    .pagina-inicio .inicio-conteudo {
+        max-width: 720px;
+    }
 
-.acesso-rapido h2 {
-    font-size: 14px;
-    margin: 0 0 9px;
-    color: #203B34;
-}
-
-.atalho {
-    display: inline-block;
-    font-size: 12px;
-    border: 1px solid #527B70;
-    border-radius: 20px;
-    color: #315E53;
-    padding: 10px 14px;
-    margin: 0 5px 6px 0;
-    text-decoration: none;
-}
-
-.aviso-beta {
-    margin: 10px 0 0;
-    color: #65756E;
-    font-size: 11px;
-    line-height: 1.4;
+    .pagina-inicio .grade-regioes {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 
@@ -868,10 +940,6 @@ body {
 }
 
 @media (max-width: 350px) {
-    .campo-busca input {
-        font-size: 11px;
-    }
-
 }
 
 /* Formulário */

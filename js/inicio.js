@@ -2,9 +2,9 @@
 const termos = {
     tornozelo: 'tornozelo pé',
     joelho: 'joelho',
-    lombar: 'lombar coluna oswestry odi roland-morris rmdq start back sbst',
+    lombar: 'lombar coluna oswestry odi roland-morris rmdq start back sbst demonstração demo',
     ombro: 'ombro',
-    cotovelo: 'cotovelo mão',
+    cotovelo: 'cotovelo e mão',
     cervical: 'cervical pescoço'
 };
 
@@ -21,6 +21,7 @@ function normalizar(texto) {
 const busca = document.querySelector('#busca');
 const cartoes = document.querySelectorAll('.cartao-regiao');
 const aviso = document.querySelector('#sem-resultados');
+const acessoRapido = document.querySelector('#acesso-rapido');
 
 
 // Pesquisa
@@ -42,6 +43,9 @@ function pesquisar() {
             cartao.hidden = true;
         }
     }
+
+    // Mostra o atalho quando combina com a pesquisa
+    acessoRapido.hidden = !normalizar('oswestry odi lombar coluna demonstração demo').includes(texto);
 
     // Aviso sem resultados
     aviso.hidden = encontrados > 0;
