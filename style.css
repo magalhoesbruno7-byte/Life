@@ -504,8 +504,8 @@ body {
 
 .pagina-inicio .cabecalho-inicio {
     background: #39675D;
-    padding: 16px 16px 40px;
-    border-radius: 0 0 50% 50% / 0 0 16px 16px;
+    padding: 24px 16px 64px;
+    border-radius: 0 0 50% 50% / 0 0 24px 24px;
 }
 
 .pagina-inicio .topo-inicio {
