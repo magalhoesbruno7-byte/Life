@@ -761,7 +761,7 @@ body {
 
 /* Ajustes para telas menores e maiores */
 
-@media (max-width: 360px) {
+@media (max-width: 384px) {
     .pagina-inicio .nome-regiao {
         font-size: 18px;
     }
