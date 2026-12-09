@@ -449,16 +449,11 @@ body {
 }
 
 .titulo-lista {
-    margin: 0 0 4px;
-    color: #203B34;
-    font-size: 20px;
-    font-weight: 700;
-    line-height: 1.2;
-}
-
-.pagina-categorias .orientacao {
-    margin: 0 0 16px;
+    margin: 0 0 8px;
+    color: #52685F;
     font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
 }
 
 .pagina-categorias .lista-opcoes {
@@ -467,9 +462,9 @@ body {
 
 .cartao-questionario {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 4px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
     background: #FFFDFB;
     border: 1px solid #D6D7CB;
     border-radius: 12px;
@@ -479,16 +474,24 @@ body {
     min-height: 80px;
 }
 
-/* Nome e sigla na mesma linha */
-.nome-instrumento, .descricao-instrumento {
+/* Agrupa o nome com a descrição */
+.nome-instrumento {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 8px;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
 }
 
-.nome-instrumento {
-    align-items: baseline;
+.sigla-instrumento {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+/* Mantém as siglas alinhadas mesmo sem a seta */
+.cartao-questionario.indisponivel .sigla-instrumento {
+    padding-right: 28px;
 }
 
 .cartao-questionario strong {
@@ -496,7 +499,7 @@ body {
     line-height: 1.25;
 }
 
-.nome-instrumento span {
+.sigla-instrumento span {
     color: #65756E;
     font-size: 12px;
     flex-shrink: 0;
@@ -507,10 +510,6 @@ body {
     font-size: 14px;
     line-height: 1.4;
     color: #52685F;
-}
-
-.descricao-instrumento {
-    min-height: 20px;
 }
 
 .cartao-questionario svg {
