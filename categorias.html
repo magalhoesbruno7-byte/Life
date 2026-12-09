@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIFE - Região corporal</title>
+    <link rel="icon" href="assets/interface/logo-life-transparente.png">
+
+    <!-- Pico CSS -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+
+    <!-- CSS do site -->
+    <link rel="stylesheet" href="style.css">
+    <script defer src="js/categorias.js"></script>
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <a href="LIFE.html" class="botao-voltar" aria-label="Voltar ao início">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m14 5-7 7 7 7"/>
+            </svg>
+        </a>
+
+        <div class="titulo-cabecalho"><strong id="nome-regiao">Lombar</strong></div>
+    </header>
+
+    <!-- Área principal -->
+    <main class="area-principal">
+        <section class="questionario">
+            <div id="lista-questionarios" hidden>
+                <p class="orientacao">Escolha o questionário para aplicar ao paciente</p>
+
+                <div class="lista-opcoes">
+                    <a href="questionario.html" class="cartao-questionario">
+                        <div>
+                            <strong>Oswestry</strong>
+                            <small>Incapacidade funcional · demonstração</small>
+                        </div>
+                        <span>ODI</span>
+                    </a>
+
+                    <div id="roland" class="cartao-questionario indisponivel" aria-disabled="true">
+                        <div>
+                            <strong>Roland-Morris</strong>
+                            <small>Incapacidade por dor lombar</small>
+                            <small class="estado-instrumento">Em construção</small>
+                        </div>
+                        <span>RMDQ</span>
+                    </div>
+
+                    <div class="cartao-questionario indisponivel" aria-disabled="true">
+                        <div>
+                            <strong>STarT Back</strong>
+                            <small>Triagem de risco</small>
+                            <small class="estado-instrumento">Em construção</small>
+                        </div>
+                        <span>SBST</span>
+                    </div>
+                </div>
+
+                <p class="aviso-beta">O Oswestry abre somente os exemplos de interface da alfa.</p>
+            </div>
+
+            <!-- Região indisponível -->
+            <div id="em-construcao" class="em-construcao" hidden>
+                <img src="assets/interface/logo-life-transparente.png" alt="Logo da LIFE">
+                <h1>Em construção</h1>
+                <p>Esta parte ainda não está disponível no protótipo. Os questionários entram aqui na versão final.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Menu inferior -->
+    <nav class="menu-inferior" aria-label="Navegação principal">
+        <a class="menu-item ativo" href="LIFE.html" aria-current="page">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="3" width="14" height="18" rx="2"/>
+                <path d="M9 8h6M9 12h6M9 16h4"/>
+            </svg>
+            <span>Questionários</span>
+        </a>
+
+        <button class="menu-item" disabled title="Histórico ainda indisponível">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="7" r="3"/>
+                <path d="M5 21v-2a7 7 0 0 1 14 0v2"/>
+            </svg>
+            <span>Histórico</span>
+        </button>
+
+        <button class="menu-item" disabled title="Ajustes ainda indisponíveis">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>
+            </svg>
+            <span>Ajustes</span>
+        </button>
+    </nav>
+</body>
+</html>

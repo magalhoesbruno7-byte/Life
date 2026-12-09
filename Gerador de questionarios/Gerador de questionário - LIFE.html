@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de arquivos de questionário</title>
+    <script type="importmap">
+        {
+            "imports": {
+                "alpine-cdn": "https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/module.esm.js",
+                "rotinas-vanilla": "./Rotinas%20do%20gerador%20de%20questionarios.js",
+                "principal": "./C%C3%B3digo%20do%20gerador%20de%20question%C3%A1rios%20-%20LIFE.js"
+            }
+        }
+    </script>
+    <script type="module">
+        import { inicializador } from "principal";
+        inicializador();
+    </script>
+</head>
+<body>
+    <h1>Gerador de arquivos de questionário - LIFE</h1>
+    <div id="sumário" x-data>
+        <label>
+            É uma questão obrigatória?
+            <br>
+            <input type="checkbox" x-model="$store.sumario.obrigatoriedade" />
+        </label>
+        <br>
+        <label>
+            Quantas questões há neste questionário?
+            <br>
+            <input
+                type="number"
+                min="1"
+                @change="$store.sumario.validade_sumario()"
+                x-model.debounce.500ms.number="$store.sumario.num_questoes"
+            />
+        </label>
+        <br>
+        <label>
+            Quantos tipos de resposta há neste questionário?<br>
+            Exemplo de tipo de resposta: "sim ou não", "ótimo, bom ou ruim" e similares
+            <br>
+            <input
+                type="number"
+                min="1"
+                @change="$store.sumario.validade_sumario()"
+                x-model.debounce.500ms.number="$store.sumario.num_tipos_resposta"
+            />
+        </label>
+        <br>
+        <label>
+            Qual o enunciado inicial do questionário?
+            <br>
+            <textarea
+                name="campo enunciado inicial"
+                cols="70"
+                rows="10"
+                placeholder="Insira o enunciado inicial aqui"
+                x-model.lazy="$store.sumario.enunciado_inicial"
+            ></textarea>
+        </label>
+
+        <hgroup>
+            <h2>Resumo dos valores Utf-8 da seção sumário</h2>
+            <p x-text="'Obrigatoriedade: ' + $store.rotina.converter_utf8(Number($store.sumario.obrigatoriedade))"></p>
+            <p x-text="'Número de questões: ' + $store.rotina.converter_utf8($store.sumario.num_questoes)"></p>
+            <p x-text="'Número de tipos de resposta: ' + $store.rotina.converter_utf8($store.sumario.num_tipos_resposta)"></p>
+            <p x-text="'Enunciado inicial: ' + $store.rotina.converter_utf8($store.sumario.enunciado_inicial)"></p>
+        </hgroup>
+    </div>
+</body>
+</html>
