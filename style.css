@@ -606,17 +606,16 @@ body {
 .grade-regioes {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+    gap: 16px;
 }
 
 .cartao-regiao {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-rows: 1fr auto auto;
+    justify-items: center;
     align-items: center;
-    justify-content: space-between;
-    gap: 9px;
-    padding: 12px 10px;
-    min-height: 174px;
+    gap: 8px;
+    padding: 16px;
     text-align: center;
     text-decoration: none;
     border-radius: 16px;
@@ -626,15 +625,14 @@ body {
     color: #203B34;
 }
 
+/* O título ocupa o espaço necessário para uma ou mais linhas */
+
 .nome-regiao {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    align-self: end;
     width: 100%;
-    min-height: 58px;
     font-size: 26px;
     font-weight: 700;
-    line-height: 1.08;
+    line-height: 1.2;
 }
 
 .cartao-regiao img {
@@ -647,7 +645,7 @@ body {
 .selo-regiao {
     color: #65756E;
     font-size: 12px;
-    line-height: 1.25;
+    line-height: 1.5;
     font-weight: 400;
 }
 
@@ -668,16 +666,16 @@ body {
 
 @media (max-width: 360px) {
     .pagina-inicio .area-principal {
-        padding-left: 14px;
-        padding-right: 14px;
+        padding-left: 16px;
+        padding-right: 16px;
     }
 
     .cartao-regiao {
-        padding: 10px 8px;
+        padding: 8px;
     }
 
     .nome-regiao {
-        font-size: 23px;
+        font-size: 24px;
     }
 }
 
