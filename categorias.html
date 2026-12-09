@@ -12,8 +12,8 @@
           href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
 
     <!-- CSS do site -->
-    <link rel="stylesheet" href="style.css?v=12">
-    <script defer src="js/categorias.js"></script>
+    <link rel="stylesheet" href="style.css?v=13">
+    <script defer src="js/categorias.js?v=2"></script>
 </head>
 
 <body>
@@ -26,12 +26,19 @@
             </svg>
         </a>
 
-        <div class="titulo-cabecalho"><strong id="nome-regiao">Lombar</strong></div>
+        <div class="titulo-cabecalho"><strong>Questionários</strong></div>
     </header>
 
     <!-- Área principal -->
     <main class="area-principal">
         <section class="questionario">
+
+            <!-- Região selecionada -->
+            <div class="titulo-regiao">
+                <p>Região corporal</p>
+                <h1 id="nome-regiao">Lombar</h1>
+            </div>
+
             <div id="lista-questionarios" hidden>
                 <p class="orientacao">Selecione um questionário</p>
 
@@ -68,7 +75,7 @@
             <!-- Região indisponível -->
             <div id="em-construcao" class="em-construcao" hidden>
                 <img src="assets/interface/logo-life-transparente.png" alt="Logo da LIFE">
-                <h1>Nenhum questionário disponível</h1>
+                <h2>Nenhum questionário disponível</h2>
                 <p>Selecione outra região corporal.</p>
             </div>
         </section>

@@ -5,7 +5,7 @@ const regioes = {
     lombar: 'Lombar',
     ombro: 'Ombro',
     cotovelo: 'Cotovelo e mão',
-    cervical: 'Cervical'
+    cervical: 'Pescoço'
 };
 
 
@@ -24,7 +24,7 @@ if (Object.hasOwn(regioes, regiao)) {
 }
 
 
-// Cabeçalho
+// Mostra a região selecionada
 document.querySelector('#nome-regiao').textContent = nome;
 document.title = 'LIFE - ' + nome;
 

@@ -388,6 +388,24 @@ body {
 
 /* Lista de questionários */
 
+.titulo-regiao {
+    margin-bottom: 16px;
+}
+
+.titulo-regiao p {
+    margin: 0 0 4px;
+    color: #52685F;
+    font-size: 14px;
+}
+
+.titulo-regiao h1 {
+    margin: 0;
+    color: #203B34;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
 .cartao-questionario {
     display: flex;
     align-items: center;
@@ -449,7 +467,7 @@ body {
     margin-bottom: 14px;
 }
 
-.em-construcao h1 {
+.em-construcao h2 {
     font-size: 18px;
     margin: 0 0 9px;
 }
