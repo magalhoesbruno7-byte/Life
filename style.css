@@ -504,7 +504,7 @@ body {
 
 .pagina-inicio .cabecalho-inicio {
     background: #39675D;
-    padding: 24px 16px 64px;
+    padding: 24px 16px 16px;
     border-radius: 0 0 50% 50% / 0 0 24px 24px;
 }
 
@@ -548,7 +548,7 @@ body {
     min-height: 48px;
     position: relative;
     padding: 0 16px;
-    margin: -24px 0 16px;
+    margin: 40px 0 0;
     border: 1px solid #D6D7CB;
     border-radius: 8px;
     background: #FFFDFB;
@@ -584,7 +584,7 @@ body {
 /* O foco aparece no campo inteiro */
 
 .pagina-inicio .campo-busca:focus-within {
-    outline: 2px solid #315E53;
+    outline: 2px solid white;
     outline-offset: 2px;
 }
 
@@ -596,7 +596,7 @@ body {
 /* Conteúdo e acesso rápido */
 
 .pagina-inicio .conteudo-inicio {
-    padding: 0 16px 24px;
+    padding: 8px 16px 24px;
 }
 
 .pagina-inicio section {
@@ -604,12 +604,12 @@ body {
 }
 
 .pagina-inicio .acesso-rapido {
-    margin-bottom: 24px;
+    margin-top: 16px;
 }
 
 .pagina-inicio .acesso-rapido h2 {
     margin: 0 0 8px;
-    color: #52685F;
+    color: #E0EDE8;
     font-size: 14px;
     line-height: 1.5;
     font-weight: 400;
