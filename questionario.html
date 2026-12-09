@@ -54,7 +54,7 @@
                 <!-- Perguntas -->
                 <template x-for="(pergunta, indice) in perguntas" :key="indice">
                     <section x-show="etapa === indice + 1">
-                        <p class="texto-ilustrativo">Texto ilustrativo - não utilizar clinicamente</p>
+                        <p class="texto-ilustrativo">Uso demonstrativo. Não utilizar em avaliações clínicas.</p>
 
                         <fieldset class="grupo-pergunta">
                             <legend class="titulo-pergunta" x-text="pergunta.texto"></legend>
@@ -96,7 +96,7 @@
                                 </div>
                             </div>
 
-                            <span class="resultado-classificacao">Demonstração concluída</span>
+                            <span class="resultado-classificacao">Questionário concluído</span>
                         </div>
 
                         <div class="resumo-respostas">
@@ -111,7 +111,7 @@
                             </ol>
                         </div>
 
-                        <p class="rodape-relatorio">LIFE · Versão beta · Uso exclusivamente demonstrativo.</p>
+                        <p class="rodape-relatorio">LIFE · Uso exclusivamente demonstrativo. Não utilizar em avaliações clínicas.</p>
                     </div>
 
                     <!-- Botões do resultado -->
@@ -119,7 +119,7 @@
                         <a href="categorias.html?regiao=lombar" class="botao-novo" role="button">Novo questionário</a>
                         <button type="button" class="botao-exportar" @click="exportar()">Exportar para PDF</button>
                         <button type="button" class="botao-anterior" @click="anterior()">Revisar respostas</button>
-                        <button type="button" class="botao-anterior" @click="reiniciar()">Refazer demonstração</button>
+                        <button type="button" class="botao-anterior" @click="reiniciar()">Refazer questionário</button>
                     </div>
                 </section>
 
