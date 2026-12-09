@@ -611,13 +611,13 @@ body {
 
 .cartao-regiao {
     display: flex;
-    position: relative;
     flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    gap: 7px;
-    padding: 12px 14px;
-    min-height: 98px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 9px;
+    padding: 12px 10px;
+    min-height: 174px;
+    text-align: center;
     text-decoration: none;
     border-radius: 16px;
     min-width: 0;
@@ -626,18 +626,29 @@ body {
     color: #203B34;
 }
 
+.nome-regiao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 58px;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.08;
+}
+
 .cartao-regiao img {
     display: block;
-    width: 43px;
-    height: 43px;
+    width: 56px;
+    height: 56px;
     object-fit: contain;
 }
 
-.nome-regiao {
-    display: block;
-    font-size: 14px;
-    font-weight: 600;
+.selo-regiao {
+    color: #65756E;
+    font-size: 12px;
     line-height: 1.25;
+    font-weight: 400;
 }
 
 .cartao-regiao:focus-visible {
@@ -655,20 +666,6 @@ body {
     border-color: #D2A532;
 }
 
-.selo-regiao {
-    position: absolute;
-    top: 12px;
-    right: 9px;
-    background: #F3E6BB;
-    color: #594A20;
-    font-size: 10px;
-    line-height: 1.25;
-    font-weight: 600;
-    border-radius: 12px;
-    padding: 4px 7px;
-    white-space: nowrap;
-}
-
 @media (max-width: 360px) {
     .pagina-inicio .area-principal {
         padding-left: 14px;
@@ -676,21 +673,14 @@ body {
     }
 
     .cartao-regiao {
-        padding: 10px;
+        padding: 10px 8px;
     }
 
-    .selo-regiao {
-        font-size: 9px;
-        right: 6px;
-        padding: 3px 5px;
+    .nome-regiao {
+        font-size: 23px;
     }
-
-    .cartao-regiao.disponivel img {
-        width: 36px;
-        height: 36px;
-    }
-
 }
+
 .acesso-rapido {
     margin-top: 17px;
 }
@@ -880,11 +870,6 @@ body {
 }
 
 @media (max-width: 350px) {
-    .selo-regiao {
-        font-size: 8px;
-        padding: 2px 4px;
-    }
-
     .campo-busca input {
         font-size: 11px;
     }
