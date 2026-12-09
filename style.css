@@ -476,7 +476,7 @@ body {
     padding: 16px;
     color: #203B34;
     text-decoration: none;
-    min-height: 96px;
+    min-height: 80px;
 }
 
 /* Nome e sigla na mesma linha */
@@ -518,11 +518,6 @@ body {
     height: 20px;
     color: #315E53;
     flex-shrink: 0;
-}
-
-.cartao-questionario .estado-instrumento {
-    font-size: 12px;
-    color: #65756E;
 }
 
 a.cartao-questionario:hover {
