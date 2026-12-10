@@ -12,7 +12,7 @@
           href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
 
     <!-- CSS do site -->
-    <link rel="stylesheet" href="style.css?v=21">
+    <link rel="stylesheet" href="style.css?v=22">
 
     <!-- Scripts do questionário -->
     <script defer src="js/perguntas.js"></script>
@@ -84,17 +84,22 @@
                         </div>
 
                         <div class="resultado-conteudo">
+                            <h1 class="titulo-relatorio">Relatório de respostas</h1>
                             <p class="resultado-descricao">Questionário demonstrativo · Lombar</p>
-                            <h1 class="resultado-percentual" x-text="respondidas() + '/' + perguntas.length"></h1>
-                            <p class="resultado-legenda">Perguntas respondidas</p>
+
+                            <div class="resultado-conclusao">
+                                <div>
+                                    <strong class="resultado-percentual" x-text="respondidas() + '/' + perguntas.length"></strong>
+                                    <p class="resultado-legenda">Perguntas respondidas</p>
+                                </div>
+                                <span class="resultado-classificacao">Concluído</span>
+                            </div>
 
                             <div class="resultado-barra" aria-hidden="true">
                                 <div class="resultado-preenchimento"
                                      :style="{ width: (respondidas() / perguntas.length * 100) + '%' }">
                                 </div>
                             </div>
-
-                            <span class="resultado-classificacao">Questionário concluído</span>
                         </div>
 
                         <div class="resumo-respostas">
