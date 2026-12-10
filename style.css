@@ -5,7 +5,10 @@
 }
 
 :root {
-    --pico-font-family: Arial, sans-serif;
+    --fonte-titulos: 'Montserrat', Arial, sans-serif;
+    --fonte-textos: 'Roboto', Arial, sans-serif;
+    --fonte-secundaria: 'Inter', Arial, sans-serif;
+    --pico-font-family: var(--fonte-textos);
     --pico-primary: #315E53;
     --pico-primary-background: #315E53;
     --pico-primary-border: #315E53;
@@ -24,8 +27,48 @@ body {
     display: flex;
     flex-direction: column;
     color: #203B34;
-    font-family: Arial, sans-serif;
+    font-family: var(--fonte-textos);
 }
+
+/* Tipografia do site */
+
+/* Montserrat nos títulos e nomes dos instrumentos */
+h1, h2, h3, h4, h5, h6,
+.pagina-inicio .marca strong,
+.pagina-inicio .nome-regiao,
+.pagina-inicio .atalho strong,
+.cabecalho-categorias strong,
+.titulo-cabecalho strong,
+.cartao-questionario strong,
+.titulo-pergunta,
+.resultado-percentual,
+.marca-relatorio strong,
+.lista-relatorio strong {
+    font-family: var(--fonte-titulos);
+}
+
+/* Roboto nos textos e controles */
+button, input, select, textarea, label {
+    font-family: var(--fonte-textos);
+}
+
+/* Inter nos textos pequenos e informações secundárias */
+small,
+.pagina-inicio .selo-regiao,
+.pagina-inicio .campo-busca input::placeholder,
+.aviso,
+.rodape-inicio p,
+.rodape-categorias p,
+.titulo-regiao p,
+.em-construcao p,
+.limites-escala,
+.resultado-descricao,
+.resultado-legenda,
+.resultado-classificacao,
+.lista-relatorio span {
+    font-family: var(--fonte-secundaria);
+}
+
 
 /* Esconde os elementos até serem exibidos */
 [hidden], [x-cloak] {
@@ -199,7 +242,7 @@ body {
     background-image: none;
     box-shadow: none;
     color: #203B34;
-    font: 16px Arial, sans-serif;
+    font: 16px var(--fonte-textos);
 }
 
 .pagina-inicio .campo-busca input::placeholder {
