@@ -12,12 +12,11 @@
           href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
 
     <!-- CSS do site -->
-    <link rel="stylesheet" href="style.css?v=27">
+    <link rel="stylesheet" href="style.css?v=34">
 
     <!-- Scripts do questionário -->
-    <link rel="stylesheet" href="joelho.css">
     <script defer src="js/perguntas-joelho.js"></script>
-    <script defer src="js/questionario-joelho.js"></script>
+    <script defer src="js/questionario-joelho.js?v=2"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 </head>
 
@@ -121,7 +120,7 @@
                             </div>
                         </div>
 
-                        <div class="resumo-respostas" x-data="{ resumoAberto: false }">
+                        <div class="resumo-respostas">
                             <h2>Resumo das respostas</h2>
                             <ol class="lista-relatorio" id="respostas-joelho">
                                 <template x-for="(pergunta, indice) in perguntas" :key="indice">
@@ -136,7 +135,7 @@
                                     </li>
                                 </template>
                             </ol>
-                            <button type="button" class="botao-resumo" @click="resumoAberto = !resumoAberto"
+                            <button type="button" class="botao-resumo" @click="alternarResumo()"
                                     :aria-expanded="resumoAberto" aria-controls="respostas-joelho">
                                 <span x-text="resumoAberto ? 'Mostrar menos' : 'Mostrar mais'">Mostrar mais</span>
                                 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
@@ -188,7 +187,7 @@
                     <button type="button" class="botao-anterior" x-show="etapa > 1"
                             @click="anterior()">Anterior</button>
                     <button type="button" class="botao-proximo"
-                            :disabled="etapa === 20 && (!atividades[0].trim() || !atividades[1].trim())" @click="proxima()"
+                            :disabled="!podeAvancar()" @click="proxima()"
                             x-text="etapa === perguntas.length ? 'Ver resultado' : 'Próxima'">Próxima</button>
                 </div>
             </form>
