@@ -68,10 +68,17 @@ function questionario() {
             }
         },
 
+        // Volta ao início sem apagar as respostas
+        editarRespostas() {
+            this.etapa = 1;
+        },
+
         // Reinicia o questionário
         reiniciar() {
-            this.respostas = criarRespostas(this.perguntas.length);
-            this.etapa = 1;
+            if (window.confirm('Apagar as respostas e começar de novo?')) {
+                this.respostas = criarRespostas(this.perguntas.length);
+                this.etapa = 1;
+            }
         }
     };
 }

@@ -12,11 +12,11 @@
           href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
 
     <!-- CSS do site -->
-    <link rel="stylesheet" href="style.css?v=12">
+    <link rel="stylesheet" href="style.css?v=19">
 
     <!-- Scripts do questionário -->
     <script defer src="js/perguntas.js"></script>
-    <script defer src="js/questionario.js"></script>
+    <script defer src="js/questionario.js?v=2"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 </head>
 
@@ -114,10 +114,13 @@
 
                     <!-- Botões do resultado -->
                     <div class="acoes-resultado">
-                        <a href="categorias.html?regiao=lombar" class="botao-novo" role="button">Novo questionário</a>
-                        <button type="button" class="botao-exportar" @click="exportar()">Exportar para PDF</button>
-                        <button type="button" class="botao-anterior" @click="anterior()">Revisar respostas</button>
-                        <button type="button" class="botao-anterior" @click="reiniciar()">Refazer questionário</button>
+                        <button type="button" class="botao-exportar" @click="exportar()">Exportar relatório em PDF</button>
+                        <button type="button" class="botao-anterior" @click="editarRespostas()">Editar respostas</button>
+
+                        <div class="acoes-secundarias">
+                            <button type="button" class="botao-reiniciar" @click="reiniciar()">Refazer do zero</button>
+                            <a href="categorias.html?regiao=lombar" class="botao-novo">Outro questionário</a>
+                        </div>
                     </div>
                 </section>
 
