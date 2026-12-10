@@ -52,9 +52,6 @@
 
             <form class="formulario-questionario" @submit.prevent x-cloak>
 
-                <!-- Aviso de uso -->
-                <p class="aviso" x-show="etapa === 1">Uso demonstrativo. Não utilizar em avaliações clínicas.</p>
-
                 <!-- Perguntas do ACL-QoL -->
                 <template x-for="(pergunta, indice) in perguntas" :key="indice">
                     <section x-show="etapa === indice + 1">
