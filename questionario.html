@@ -12,7 +12,7 @@
           href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
 
     <!-- CSS do site -->
-    <link rel="stylesheet" href="style.css?v=19">
+    <link rel="stylesheet" href="style.css?v=20">
 
     <!-- Scripts do questionário -->
     <script defer src="js/perguntas.js"></script>
@@ -114,13 +114,34 @@
 
                     <!-- Botões do resultado -->
                     <div class="acoes-resultado">
-                        <button type="button" class="botao-exportar" @click="exportar()">Exportar relatório em PDF</button>
-                        <button type="button" class="botao-anterior" @click="editarRespostas()">Editar respostas</button>
+                        <button type="button" class="botao-exportar" @click="exportar()">
+                            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+                            </svg>
+                            Exportar relatório <small>PDF</small>
+                        </button>
 
                         <div class="acoes-secundarias">
-                            <button type="button" class="botao-reiniciar" @click="reiniciar()">Refazer do zero</button>
-                            <a href="categorias.html?regiao=lombar" class="botao-novo">Outro questionário</a>
+                            <button type="button" class="botao-anterior" @click="editarRespostas()">
+                                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m15 5 4 4M4 20l4-1 12-12a2.8 2.8 0 0 0-4-4L4 15Z"/>
+                                </svg>
+                                Editar respostas
+                            </button>
+                            <button type="button" class="botao-reiniciar" @click="reiniciar()">
+                                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 12a9 9 0 1 1 3 6.7M3 5v7h7"/>
+                                </svg>
+                                Recomeçar
+                            </button>
                         </div>
+
+                        <a href="categorias.html?regiao=lombar" class="botao-novo">
+                            Escolher outro questionário
+                            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 12h14m-7-7 7 7-7 7"/>
+                            </svg>
+                        </a>
                     </div>
                 </section>
 

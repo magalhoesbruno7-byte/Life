@@ -834,22 +834,31 @@ a.cartao-questionario:focus-visible {
 .acoes-resultado {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 12px;
     margin-top: auto;
     padding-top: 24px;
 }
 
 .acoes-resultado a, .acoes-resultado button {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     width: 100%;
     margin: 0;
-    min-height: 44px;
-    padding: 10px 12px;
-    border-radius: 11px;
+    min-height: 48px;
+    padding: 8px;
+    border-radius: 10px;
     font-size: 14px;
     font-weight: 600;
     text-align: center;
     text-decoration: none;
+}
+
+.acoes-resultado svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
 }
 
 .acoes-resultado .botao-exportar {
@@ -858,35 +867,36 @@ a.cartao-questionario:focus-visible {
     color: white;
 }
 
-.acoes-resultado .botao-anterior {
-    background: transparent;
+.botao-exportar small {
+    color: #E0EDE8;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+/* Ações do questionário atual */
+.acoes-secundarias {
+    display: flex;
+    gap: 12px;
+}
+
+.acoes-secundarias button {
+    flex: 1;
+    width: 0;
+    background: #FFFDFB;
     border: 1px solid #315E53;
     color: #315E53;
 }
 
-/* Ações para iniciar outro preenchimento */
-.acoes-secundarias {
-    display: flex;
-    gap: 8px;
-    margin-top: 8px;
-}
-
-.acoes-secundarias .botao-reiniciar, .acoes-secundarias .botao-novo {
-    flex: 1;
-    width: 0;
+.acoes-resultado .botao-novo {
+    margin-top: 12px;
+    min-height: 44px;
     background: transparent;
     border: 0;
     color: #315E53;
     box-shadow: none;
 }
 
-.acoes-secundarias .botao-novo {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.acoes-secundarias a:hover, .acoes-secundarias button:hover {
+.acoes-secundarias button:hover, .acoes-resultado .botao-novo:hover {
     background: #E3ECE8;
     color: #315E53;
 }
