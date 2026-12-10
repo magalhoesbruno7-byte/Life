@@ -411,6 +411,21 @@ body {
     min-height: 32px;
 }
 
+.marca-categorias {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.marca-categorias img {
+    width: 24px;
+    height: 36px;
+    padding: 2px 5px;
+    object-fit: contain;
+    background: #F6F3EE;
+    border-radius: 4px;
+}
+
 .voltar-categorias {
     display: flex;
     align-items: center;
