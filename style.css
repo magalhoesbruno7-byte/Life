@@ -1202,14 +1202,7 @@ a.cartao-questionario:focus-visible {
     }
 
     .aviso-impressao {
-        display: block;
+        display: inline;
     }
 
-    .rodape-relatorio {
-        margin-top: 16px;
-        padding-top: 8px;
-        border-top: 1px solid #888;
-        font-size: 9pt;
-        break-inside: avoid;
-    }
 }
