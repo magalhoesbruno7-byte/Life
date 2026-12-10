@@ -994,10 +994,6 @@ a.cartao-questionario:focus-visible {
     outline-offset: 2px;
 }
 
-.aviso-impressao {
-    display: none;
-}
-
 @media screen {
     .resposta-recolhida {
         display: none;
@@ -1199,10 +1195,6 @@ a.cartao-questionario:focus-visible {
 
     .lista-relatorio span {
         margin-top: 2px;
-    }
-
-    .aviso-impressao {
-        display: inline;
     }
 
 }
