@@ -504,20 +504,9 @@ body {
     flex-shrink: 0;
 }
 
-/* Mantém as siglas alinhadas mesmo sem a seta */
-.cartao-questionario.indisponivel .sigla-instrumento {
-    padding-right: 28px;
-}
-
 .cartao-questionario strong {
     font-size: 16px;
     line-height: 1.25;
-}
-
-.sigla-instrumento span {
-    color: #65756E;
-    font-size: 12px;
-    flex-shrink: 0;
 }
 
 .cartao-questionario small {

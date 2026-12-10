@@ -2,7 +2,7 @@
 const termos = {
     tornozelo: 'tornozelo pé',
     joelho: 'joelho acl-qol acl qol aclqol ligamento cruzado anterior',
-    lombar: 'lombar coluna oswestry odi roland-morris rmdq start back sbst demonstração demo',
+    lombar: 'lombar coluna',
     ombro: 'ombro',
     cotovelo: 'cotovelo e mão',
     cervical: 'cervical pescoço'
@@ -46,7 +46,7 @@ function pesquisar() {
     }
 
     // Mostra o atalho quando combina com a pesquisa
-    let termosAtalho = normalizar('oswestry odi lombar coluna demonstração demo');
+    let termosAtalho = normalizar(termos.joelho);
 
     if (termosAtalho.includes(texto)) {
         acessoRapido.hidden = false;

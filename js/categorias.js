@@ -14,7 +14,7 @@ const parametros = new URLSearchParams(window.location.search);
 let regiao = parametros.get('regiao');
 
 if (!regiao) {
-    regiao = 'lombar';
+    regiao = 'joelho';
 }
 
 let nome = 'Região indisponível';
@@ -30,16 +30,13 @@ document.title = 'LIFE - ' + nome;
 
 
 // Mostra os questionários da região
-const lista = document.querySelector('#lista-questionarios');
 const listaJoelho = document.querySelector('#lista-joelho');
 const aviso = document.querySelector('#em-construcao');
 
-if (regiao === 'lombar') {
-    lista.hidden = false;
-    aviso.hidden = true;
-} else if (regiao === 'joelho') {
+if (regiao === 'joelho') {
     listaJoelho.hidden = false;
     aviso.hidden = true;
 } else {
+    listaJoelho.hidden = true;
     aviso.hidden = false;
 }
