@@ -414,7 +414,9 @@ body {
 .voltar-categorias {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
+    line-height: 20px;
     min-height: 40px;
     padding: 8px 12px;
     background: #527B70;
@@ -436,8 +438,10 @@ body {
 }
 
 .voltar-categorias svg {
+    display: block;
     width: 20px;
     height: 20px;
+    flex-shrink: 0;
 }
 
 .pagina-categorias .area-principal {
