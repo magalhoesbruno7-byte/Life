@@ -12,7 +12,7 @@
           href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
 
     <!-- CSS do site -->
-    <link rel="stylesheet" href="style.css?v=24">
+    <link rel="stylesheet" href="style.css?v=25">
 
     <!-- Scripts do questionário -->
     <link rel="stylesheet" href="joelho.css">
@@ -51,6 +51,9 @@
             <noscript>Ative o JavaScript para responder ao questionário.</noscript>
 
             <form class="formulario-questionario" @submit.prevent x-cloak>
+
+                <!-- Aviso de uso -->
+                <p class="aviso" x-show="etapa === 1">Uso demonstrativo. Não utilizar em avaliações clínicas.</p>
 
                 <!-- Perguntas do ACL-QoL -->
                 <template x-for="(pergunta, indice) in perguntas" :key="indice">
@@ -122,12 +125,7 @@
                         </div>
 
                         <div class="resumo-respostas" x-data="{ resumoAberto: false }">
-                            <div class="topo-resumo">
-                                <h2>Resumo das respostas</h2>
-                                <button type="button" class="botao-resumo" @click="resumoAberto = !resumoAberto"
-                                        :aria-expanded="resumoAberto" aria-controls="respostas-joelho"
-                                        x-text="resumoAberto ? 'Mostrar menos' : 'Mostrar mais'">Mostrar mais</button>
-                            </div>
+                            <h2>Resumo das respostas</h2>
                             <ol class="lista-relatorio" id="respostas-joelho">
                                 <template x-for="(pergunta, indice) in perguntas" :key="indice">
                                     <li x-show="mostrarNoRelatorio(indice)"
@@ -141,9 +139,17 @@
                                     </li>
                                 </template>
                             </ol>
+                            <button type="button" class="botao-resumo" @click="resumoAberto = !resumoAberto"
+                                    :aria-expanded="resumoAberto" aria-controls="respostas-joelho">
+                                <span x-text="resumoAberto ? 'Mostrar menos respostas' : 'Mostrar mais respostas'">Mostrar mais respostas</span>
+                                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                                     :class="{ 'seta-recolher': resumoAberto }">
+                                    <path d="m6 9 6 6 6-6"/>
+                                </svg>
+                            </button>
                         </div>
 
-                        <p class="rodape-relatorio">LIFE · Implementação acadêmica do ACL-QoL. Pontuação conforme o código fornecido, ainda não validada pela equipe clínica. Não utilizar em avaliações clínicas.</p>
+                        <p class="rodape-relatorio aviso-impressao">Uso demonstrativo. Pontuação ainda não validada pela equipe clínica. Não utilizar em avaliações clínicas.</p>
                     </div>
 
                     <!-- Botões do resultado -->

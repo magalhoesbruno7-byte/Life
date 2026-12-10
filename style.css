@@ -968,24 +968,15 @@ a.cartao-questionario:focus-visible {
     margin: 0 0 12px;
 }
 
-/* Mostra apenas as primeiras respostas na tela */
-.topo-resumo {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 12px;
-}
-
-.topo-resumo h2 {
-    margin: 0;
-}
-
+/* Controle para expandir as respostas */
 .botao-resumo {
-    width: auto;
-    margin: 0;
-    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    margin: 8px 0 0;
+    padding: 8px;
     min-height: 44px;
     background: transparent;
     border: none;
@@ -993,12 +984,29 @@ a.cartao-questionario:focus-visible {
     font-size: 14px;
     font-weight: 600;
     box-shadow: none;
-    text-decoration: underline;
+}
+
+.botao-resumo svg {
+    width: 18px;
+    height: 18px;
+}
+
+.botao-resumo .seta-recolher {
+    transform: rotate(180deg);
 }
 
 .botao-resumo:hover {
-    background: transparent;
+    background: #E3ECE8;
     color: #294F46;
+}
+
+.botao-resumo:focus-visible {
+    outline: 2px solid #315E53;
+    outline-offset: 2px;
+}
+
+.aviso-impressao {
+    display: none;
 }
 
 @media screen {
@@ -1174,11 +1182,6 @@ a.cartao-questionario:focus-visible {
         margin-top: 16px;
     }
 
-    .topo-resumo {
-        display: block;
-        margin: 0;
-    }
-
     .resumo-respostas h2 {
         font-size: 12pt;
         margin-bottom: 8px;
@@ -1191,9 +1194,10 @@ a.cartao-questionario:focus-visible {
     }
 
     .lista-relatorio li {
-        margin: 0 0 10px;
-        padding: 0;
+        margin: 0 0 8px;
+        padding: 0 0 8px;
         border: none;
+        border-bottom: 1px solid #D6D6D6;
         border-radius: 0;
         background: transparent;
         break-inside: avoid;
@@ -1206,6 +1210,10 @@ a.cartao-questionario:focus-visible {
 
     .lista-relatorio span {
         margin-top: 2px;
+    }
+
+    .aviso-impressao {
+        display: block;
     }
 
     .rodape-relatorio {
