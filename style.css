@@ -415,6 +415,10 @@ body {
     display: flex;
     align-items: center;
     gap: 8px;
+    padding: 2px 10px;
+    background: #F6F3EE;
+    color: #203B34;
+    border-radius: 8px;
 }
 
 .marca-categorias img {
@@ -422,7 +426,10 @@ body {
     height: 36px;
     object-fit: contain;
     display: block;
-    filter: brightness(1.8) saturate(0.85);
+}
+
+.marca-categorias strong {
+    color: #203B34;
 }
 
 .voltar-categorias {
