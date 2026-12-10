@@ -888,8 +888,11 @@ a.cartao-questionario:focus-visible {
 }
 
 .acoes-resultado .botao-novo {
-    margin-top: 12px;
+    align-self: center;
+    width: auto;
+    margin-top: 0;
     min-height: 44px;
+    padding: 8px 16px;
     background: transparent;
     border: 0;
     color: #315E53;
