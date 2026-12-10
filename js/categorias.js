@@ -29,14 +29,17 @@ document.querySelector('#nome-regiao').textContent = nome;
 document.title = 'LIFE - ' + nome;
 
 
-// Só a lombar por enquanto
+// Mostra os questionários da região
 const lista = document.querySelector('#lista-questionarios');
+const listaJoelho = document.querySelector('#lista-joelho');
 const aviso = document.querySelector('#em-construcao');
 
 if (regiao === 'lombar') {
     lista.hidden = false;
     aviso.hidden = true;
+} else if (regiao === 'joelho') {
+    listaJoelho.hidden = false;
+    aviso.hidden = true;
 } else {
-    lista.hidden = true;
     aviso.hidden = false;
 }

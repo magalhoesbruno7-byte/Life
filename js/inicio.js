@@ -1,7 +1,7 @@
 // Termos da pesquisa
 const termos = {
     tornozelo: 'tornozelo pé',
-    joelho: 'joelho',
+    joelho: 'joelho acl-qol acl qol aclqol ligamento cruzado anterior',
     lombar: 'lombar coluna oswestry odi roland-morris rmdq start back sbst demonstração demo',
     ombro: 'ombro',
     cotovelo: 'cotovelo e mão',

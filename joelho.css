@@ -1,0 +1,44 @@
+/* Escalas do questionário do joelho */
+
+.escala-joelho {
+    padding: 16px;
+    border: 1px solid #D6D7CB;
+    border-radius: 12px;
+    background: #FFFDFB;
+}
+
+.escala-joelho label {
+    margin: 0 0 12px;
+    font-weight: 600;
+    color: #203B34;
+}
+
+.escala-joelho input[type="range"] {
+    width: 100%;
+    margin: 0 0 8px;
+    accent-color: #315E53;
+}
+
+.limites-escala {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 12px;
+    color: #52685F;
+}
+
+.limites-escala span {
+    width: 50%;
+}
+
+.limites-escala span:last-child {
+    text-align: right;
+}
+
+.opcao-trabalho {
+    padding: 16px;
+    border: 1px solid #D6D7CB;
+    border-radius: 12px;
+    background: #FFFDFB;
+    color: #203B34;
+}
